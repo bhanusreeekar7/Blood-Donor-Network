@@ -1,0 +1,13 @@
+ID,Task,O,M,P,Expected days,Standard deviation
+1.1,Backlog,1,2,3,2,0.33
+1.2,Prototype,2,3,4,3,0.33
+2.1,Registration,3,5,7,5,0.67
+2.2,History and status,3,4,5,4,0.33
+2.3,Camps,3,5,7,5,0.67
+3.1,Requests,3,4,5,4,0.33
+3.2,Map matching,4,5,12,6,1.33
+3.3,SMS replies,3,4,11,5,1.33
+4.1,Stock,3,4,5,4,0.33
+4.2,Reservations,4,6,8,6,0.67
+5.1,System tests,5,7,9,7,0.67
+5.2,Deployment,2,3,4,3,0.33
